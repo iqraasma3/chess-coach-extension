@@ -1,0 +1,2 @@
+Tested: local mock of chess.com pages (analysis, /play/online with live-game markers, /play/computer with a bot marker) in Chrome 157 via an unpacked build. Panel + Stockfish worked on analysis/computer mocks; /play/online showed only the notice.
+Untested: real chess.com DOM selectors (board `.piece wp square-NN`, `.highlight`, live-game and bot markers in mode.js). They are best guesses and fail safe: if a marker is missing the extension turns itself off.
